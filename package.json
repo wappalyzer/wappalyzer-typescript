@@ -1,0 +1,13 @@
+{
+  "name": "@wappalyzer/sdk",
+  "version": "1.0.0",
+  "description": "Official Wappalyzer API v3 client for Node.js and TypeScript",
+  "author": "Wappalyzer",
+  "homepage": "https://www.wappalyzer.com/docs/api/v3/sdks",
+  "keywords": ["wappalyzer", "technologies", "enrichment"],
+  "engines": { "node": ">=20" },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "publishConfig": { "access": "public" }
+}
